@@ -1,0 +1,368 @@
+{
+  "classes": [
+    "Humaniora & Sosial",
+    "Ilmu Hayati & Kesehatan",
+    "Teknik & Komputasi"
+  ],
+  "feature_cols": [
+    "NILAI_MATEMATIKA",
+    "NILAI_FISIKA",
+    "NILAI_BIOLOGI",
+    "NILAI_KIMIA",
+    "NILAI_INFORMATIKA",
+    "NILAI_BINDONESIA",
+    "NILAI_BINGGRIS",
+    "NILAI_SOSIOLOGI",
+    "NILAI_EKONOMI",
+    "NILAI_GEOGRAFI",
+    "BASE_HUMSOS",
+    "BASE_TEKNOIT"
+  ],
+  "results": {
+    "Random Forest": {
+      "Accuracy": 0.768,
+      "Precision_Micro": 0.768,
+      "Precision_Macro": 0.7648921720947048,
+      "Precision_Weighted": 0.7657644065312343,
+      "Recall_Micro": 0.768,
+      "Recall_Macro": 0.7532882589334203,
+      "Recall_Weighted": 0.768,
+      "F1_Micro": 0.768,
+      "F1_Macro": 0.7560339556257144,
+      "F1_Weighted": 0.7629991104768167,
+      "AUC_Macro": 0.8920181722681665,
+      "AUC_Weighted": 0.8681970876744894,
+      "AUC_Per_Class": {
+        "Humaniora & Sosial": 0.8853525641025641,
+        "Ilmu Hayati & Kesehatan": 0.9775371925173074,
+        "Teknik & Komputasi": 0.8131647601846276
+      },
+      "Confusion_Matrix": [
+        [
+          107,
+          0,
+          13
+        ],
+        [
+          0,
+          23,
+          8
+        ],
+        [
+          30,
+          7,
+          62
+        ]
+      ],
+      "Classification_Report": {
+        "Humaniora & Sosial": {
+          "precision": 0.781021897810219,
+          "recall": 0.8916666666666667,
+          "f1-score": 0.8326848249027238,
+          "support": 120.0
+        },
+        "Ilmu Hayati & Kesehatan": {
+          "precision": 0.7666666666666667,
+          "recall": 0.7419354838709677,
+          "f1-score": 0.7540983606557377,
+          "support": 31.0
+        },
+        "Teknik & Komputasi": {
+          "precision": 0.7469879518072289,
+          "recall": 0.6262626262626263,
+          "f1-score": 0.6813186813186813,
+          "support": 99.0
+        },
+        "accuracy": 0.768,
+        "macro avg": {
+          "precision": 0.7648921720947048,
+          "recall": 0.7532882589334203,
+          "f1-score": 0.7560339556257144,
+          "support": 250.0
+        },
+        "weighted avg": {
+          "precision": 0.7657644065312343,
+          "recall": 0.768,
+          "f1-score": 0.7629991104768167,
+          "support": 250.0
+        }
+      }
+    },
+    "SVM (RBF)": {
+      "Accuracy": 0.812,
+      "Precision_Micro": 0.812,
+      "Precision_Macro": 0.8279461279461279,
+      "Precision_Weighted": 0.8369535353535353,
+      "Recall_Micro": 0.812,
+      "Recall_Macro": 0.8201830129249484,
+      "Recall_Weighted": 0.812,
+      "F1_Micro": 0.812,
+      "F1_Macro": 0.80294551664393,
+      "F1_Weighted": 0.7995194938405343,
+      "AUC_Macro": 0.8926888051464595,
+      "AUC_Weighted": 0.8677600941620899,
+      "AUC_Per_Class": {
+        "Humaniora & Sosial": 0.8837820512820512,
+        "Ilmu Hayati & Kesehatan": 0.9815878627191044,
+        "Teknik & Komputasi": 0.8126965014382233
+      },
+      "Confusion_Matrix": [
+        [
+          119,
+          0,
+          1
+        ],
+        [
+          0,
+          28,
+          3
+        ],
+        [
+          35,
+          8,
+          56
+        ]
+      ],
+      "Classification_Report": {
+        "Humaniora & Sosial": {
+          "precision": 0.7727272727272727,
+          "recall": 0.9916666666666667,
+          "f1-score": 0.8686131386861314,
+          "support": 120.0
+        },
+        "Ilmu Hayati & Kesehatan": {
+          "precision": 0.7777777777777778,
+          "recall": 0.9032258064516129,
+          "f1-score": 0.835820895522388,
+          "support": 31.0
+        },
+        "Teknik & Komputasi": {
+          "precision": 0.9333333333333333,
+          "recall": 0.5656565656565656,
+          "f1-score": 0.7044025157232704,
+          "support": 99.0
+        },
+        "accuracy": 0.812,
+        "macro avg": {
+          "precision": 0.8279461279461279,
+          "recall": 0.8201830129249484,
+          "f1-score": 0.80294551664393,
+          "support": 250.0
+        },
+        "weighted avg": {
+          "precision": 0.8369535353535353,
+          "recall": 0.812,
+          "f1-score": 0.7995194938405343,
+          "support": 250.0
+        }
+      }
+    },
+    "Gradient Boosting": {
+      "Accuracy": 0.732,
+      "Precision_Micro": 0.732,
+      "Precision_Macro": 0.7350540310157525,
+      "Precision_Weighted": 0.7312541999701846,
+      "Recall_Micro": 0.732,
+      "Recall_Macro": 0.7226702508960573,
+      "Recall_Weighted": 0.732,
+      "F1_Micro": 0.732,
+      "F1_Macro": 0.7284970818928663,
+      "F1_Weighted": 0.7313977026876324,
+      "AUC_Macro": 0.881725796542975,
+      "AUC_Weighted": 0.8564606415024993,
+      "AUC_Per_Class": {
+        "Humaniora & Sosial": 0.8704487179487179,
+        "Ilmu Hayati & Kesehatan": 0.9711297687435557,
+        "Teknik & Komputasi": 0.8035989029366511
+      },
+      "Confusion_Matrix": [
+        [
+          95,
+          1,
+          24
+        ],
+        [
+          2,
+          22,
+          7
+        ],
+        [
+          27,
+          6,
+          66
+        ]
+      ],
+      "Classification_Report": {
+        "Humaniora & Sosial": {
+          "precision": 0.7661290322580645,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.7786885245901639,
+          "support": 120.0
+        },
+        "Ilmu Hayati & Kesehatan": {
+          "precision": 0.7586206896551724,
+          "recall": 0.7096774193548387,
+          "f1-score": 0.7333333333333333,
+          "support": 31.0
+        },
+        "Teknik & Komputasi": {
+          "precision": 0.6804123711340206,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.673469387755102,
+          "support": 99.0
+        },
+        "accuracy": 0.732,
+        "macro avg": {
+          "precision": 0.7350540310157525,
+          "recall": 0.7226702508960573,
+          "f1-score": 0.7284970818928663,
+          "support": 250.0
+        },
+        "weighted avg": {
+          "precision": 0.7312541999701846,
+          "recall": 0.732,
+          "f1-score": 0.7313977026876324,
+          "support": 250.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.752,
+      "Precision_Micro": 0.752,
+      "Precision_Macro": 0.7592946269416858,
+      "Precision_Weighted": 0.7496783804430863,
+      "Recall_Micro": 0.752,
+      "Recall_Macro": 0.7734875638101445,
+      "Recall_Weighted": 0.752,
+      "F1_Micro": 0.752,
+      "F1_Macro": 0.7636955636955637,
+      "F1_Weighted": 0.7479677655677656,
+      "AUC_Macro": 0.8726854580971778,
+      "AUC_Weighted": 0.842139332909976,
+      "AUC_Per_Class": {
+        "Humaniora & Sosial": 0.855,
+        "Ilmu Hayati & Kesehatan": 0.9795257033436442,
+        "Teknik & Komputasi": 0.7835306709478894
+      },
+      "Confusion_Matrix": [
+        [
+          100,
+          0,
+          20
+        ],
+        [
+          1,
+          27,
+          3
+        ],
+        [
+          31,
+          7,
+          61
+        ]
+      ],
+      "Classification_Report": {
+        "Humaniora & Sosial": {
+          "precision": 0.7575757575757576,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.7936507936507936,
+          "support": 120.0
+        },
+        "Ilmu Hayati & Kesehatan": {
+          "precision": 0.7941176470588235,
+          "recall": 0.8709677419354839,
+          "f1-score": 0.8307692307692308,
+          "support": 31.0
+        },
+        "Teknik & Komputasi": {
+          "precision": 0.7261904761904762,
+          "recall": 0.6161616161616161,
+          "f1-score": 0.6666666666666666,
+          "support": 99.0
+        },
+        "accuracy": 0.752,
+        "macro avg": {
+          "precision": 0.7592946269416858,
+          "recall": 0.7734875638101445,
+          "f1-score": 0.7636955636955637,
+          "support": 250.0
+        },
+        "weighted avg": {
+          "precision": 0.7496783804430863,
+          "recall": 0.752,
+          "f1-score": 0.7479677655677656,
+          "support": 250.0
+        }
+      }
+    },
+    "k-NN": {
+      "Accuracy": 0.776,
+      "Precision_Micro": 0.776,
+      "Precision_Macro": 0.7742180770887166,
+      "Precision_Weighted": 0.7744967700258398,
+      "Recall_Micro": 0.776,
+      "Recall_Macro": 0.8004860432279788,
+      "Recall_Weighted": 0.776,
+      "F1_Micro": 0.776,
+      "F1_Macro": 0.7843465757524496,
+      "F1_Weighted": 0.7728798032505304,
+      "AUC_Macro": 0.8999580395475818,
+      "AUC_Weighted": 0.881347611637206,
+      "AUC_Per_Class": {
+        "Humaniora & Sosial": 0.8993269230769231,
+        "Ilmu Hayati & Kesehatan": 0.9681838267786124,
+        "Teknik & Komputasi": 0.8323633687872098
+      },
+      "Confusion_Matrix": [
+        [
+          101,
+          0,
+          19
+        ],
+        [
+          1,
+          28,
+          2
+        ],
+        [
+          26,
+          8,
+          65
+        ]
+      ],
+      "Classification_Report": {
+        "Humaniora & Sosial": {
+          "precision": 0.7890625,
+          "recall": 0.8416666666666667,
+          "f1-score": 0.8145161290322581,
+          "support": 120.0
+        },
+        "Ilmu Hayati & Kesehatan": {
+          "precision": 0.7777777777777778,
+          "recall": 0.9032258064516129,
+          "f1-score": 0.835820895522388,
+          "support": 31.0
+        },
+        "Teknik & Komputasi": {
+          "precision": 0.7558139534883721,
+          "recall": 0.6565656565656566,
+          "f1-score": 0.7027027027027027,
+          "support": 99.0
+        },
+        "accuracy": 0.776,
+        "macro avg": {
+          "precision": 0.7742180770887166,
+          "recall": 0.8004860432279788,
+          "f1-score": 0.7843465757524496,
+          "support": 250.0
+        },
+        "weighted avg": {
+          "precision": 0.7744967700258398,
+          "recall": 0.776,
+          "f1-score": 0.7728798032505304,
+          "support": 250.0
+        }
+      }
+    }
+  }
+}
